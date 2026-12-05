@@ -1,12 +1,6 @@
+-- Grounded in heinrich-hertz-ai (programs/launchpad/src/lib.rs, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=HERTZ)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def heinrich_hertz_aiInitialPrice : Nat := 100000
+def heinrich_hertz_aiSlope : Nat := 10
+def heinrich_hertz_aiDecimals : Nat := 9
 end LeanVerify
